@@ -1,0 +1,25 @@
+# Bibliotecas Necessárias para o Projeto ESP32 IoT
+
+## ⚠️ IMPORTANTE: Bibliotecas Nativas (NÃO instalar)
+- WiFi.h - JÁ INCLUÍDA no ESP32
+- WebServer.h - JÁ INCLUÍDA no ESP32
+
+## 📦 Bibliotecas para Instalar no Arduino IDE
+
+### 1. DHT sensor library
+- **Buscar por:** "DHT sensor library"
+- **Autor:** Adafruit
+- **Instalar também:** "Adafruit Unified Sensor"
+
+### 2. ArduinoJson
+- **Buscar por:** "ArduinoJson"
+- **Autor:** Benoit Blanchon
+
+## 🔧 Como Instalar (Arduino IDE)
+1. Tools → Manage Libraries
+2. Busque pelo nome exato
+3. Clique Install
+
+## ✅ Para Wokwi
+Todas as bibliotecas já estão disponíveis.
+Não precisa instalar nada.

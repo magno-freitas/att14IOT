@@ -1,0 +1,37 @@
+# Projeto Wokwi - Sistema IoT de Monitoramento
+
+## Link do Projeto
+Para simular este projeto no Wokwi:
+1. Acesse: https://wokwi.com/projects/new/esp32
+2. Substitua o código padrão pelo conteúdo do arquivo src/main.cpp
+3. Adicione os componentes conforme o diagram.json
+4. Execute a simulação
+
+## Componentes Necessários
+- ESP32 DevKit V1
+- DHT22 (Sensor de temperatura e umidade)
+- 3x LEDs (verde, amarelo, vermelho)
+- 3x Resistores 220Ω
+- 1x Módulo Relé 5V
+- Jumpers e protoboard
+
+## Conexões
+- DHT22 VCC → ESP32 3V3
+- DHT22 GND → ESP32 GND
+- DHT22 SDA → ESP32 GPIO4
+- LED Verde → ESP32 GPIO2 (via resistor 220Ω)
+- LED Amarelo → ESP32 GPIO5 (via resistor 220Ω)
+- LED Vermelho → ESP32 GPIO18 (via resistor 220Ω)
+- Relé IN → ESP32 GPIO19
+- Relé VCC → ESP32 3V3
+- Relé GND → ESP32 GND
+
+## Funcionamento
+1. O sistema monitora temperatura e umidade continuamente
+2. LEDs indicam status da temperatura:
+   - Verde: < 20°C (frio)
+   - Amarelo: 20-25°C (normal)
+   - Vermelho: > 25°C (quente)
+3. Interface web acessível pelo IP mostrado no monitor serial
+4. Controle automático do ventilador baseado na temperatura
+5. Possibilidade de controle manual via interface web
